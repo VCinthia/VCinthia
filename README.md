@@ -11,6 +11,7 @@
 
 ![.NET / C#](./assets/badges/dotnet.svg)
 ![Angular](./assets/badges/angular.svg)
+![React](./assets/badges/react.svg)
 ![NestJS](./assets/badges/nestjs.svg)
 ![TypeScript](./assets/badges/typescript.svg)
 ![PostgreSQL](./assets/badges/postgresql.svg)
@@ -22,7 +23,7 @@
 
 ```
 backend  → .NET / C# · ASP.NET Core · EF Core · NestJS
-frontend → Angular · TypeScript · Blazor
+frontend → Angular · React · TypeScript · Blazor
 data     → PostgreSQL · SQL · Docker
 tooling  → GitHub Actions · Figma · AI-assisted dev
 ```
